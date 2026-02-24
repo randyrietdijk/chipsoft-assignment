@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ChipSoftAssignment.API/ChipSoftAssignment.API.csproj" Id="dc63aa99-ac81-4e68-91f1-19fa86727274" />
+  <Project Path="ChipSoftAssignment.Tests/ChipSoftAssignment.Tests.csproj" Id="cbde0853-7e75-4897-a43a-295f73f6d4a7" />
+</Solution>
